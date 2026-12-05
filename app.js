@@ -18,6 +18,24 @@
     rv.forEach(e => io.observe(e));
   }
 
+  /* hero welcome: split the headline into masked words, then play once fonts are in */
+  const heroEl = $('#hero');
+  if (heroEl) {
+    const splitHero = () => {
+      let i = 0;
+      $$('.hero__h > span', heroEl).forEach(line => {
+        line.innerHTML = line.textContent.trim().split(/\s+/).map(w => `<span class="hero__w"><span class="hero__wi" style="--i:${i++}">${w}</span></span>`).join(' ');
+      });
+    };
+    splitHero();
+    d.addEventListener('hl:lang', splitHero);
+    if (calm) heroEl.classList.add('is-calm', 'is-go');
+    else {
+      const go = () => requestAnimationFrame(() => requestAnimationFrame(() => heroEl.classList.add('is-go')));
+      Promise.race([d.fonts ? d.fonts.ready : Promise.resolve(), new Promise(r => setTimeout(r, 900))]).then(go);
+    }
+  }
+
   /* Fostra photo reveal: a stone panel slides off to the right, the navy panel
      beneath follows half a second later, and the picture settles from 1.25x
      over 2.5s. Fires when the photo's top reaches 80% of the screen. */

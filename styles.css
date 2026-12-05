@@ -554,3 +554,24 @@ html[lang=es] .hero__h{font-size:clamp(34px,4.2vw,64px)}
 .ia__d,.ia__l{position:absolute;top:0;right:0;width:100%;height:100%;pointer-events:none;display:block}
 .ia__d{z-index:6;background:var(--line)}
 .ia__l{z-index:5;background:var(--navy)}
+
+/* ---------- hero welcome ----------
+   The drone video fades up from navy and settles from 1.15x, the gold label
+   slides in from the left, the headline rises word by word out of masks,
+   then the lede and each button follow. Fostra's load timings, staggered. */
+.hero__w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .12em;margin:0 -.04em -.12em}
+.hero__wi{display:inline-block}
+.js .hero__vid{opacity:0;transform:scale(1.15)}
+.js .hero__eb{opacity:0;transform:translateX(-40px)}
+.js .hero__wi{transform:translateY(112%)}
+.js .hero__lede p,.js .hero__cta .btn{opacity:0;transform:translateY(40px)}
+.js .hero__cta .btn--gold .btn__arrow{scale:0}
+.hero.is-go .hero__vid{opacity:1;transform:none;transition:opacity 1.8s var(--ease),transform 9s cubic-bezier(.2,.6,.3,1)}
+.hero.is-go .hero__eb{opacity:1;transform:none;transition:opacity 1.2s var(--ease) .25s,transform 1.2s cubic-bezier(.16,1,.3,1) .25s}
+.hero.is-go .hero__wi{transform:none;transition:transform 1.3s cubic-bezier(.16,1,.3,1) calc(.4s + var(--i) * .07s)}
+.hero.is-go .hero__lede p{opacity:1;transform:none;transition:opacity 1.2s var(--ease) 1.05s,transform 1.2s cubic-bezier(.16,1,.3,1) 1.05s}
+.hero.is-go .hero__cta .btn{opacity:1;transform:none;transition:opacity 1.2s var(--ease) var(--bd),transform 1.2s cubic-bezier(.16,1,.3,1) var(--bd),background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
+.hero__cta .btn:nth-child(1){--bd:1.2s}
+.hero__cta .btn:nth-child(2){--bd:1.32s}
+.hero.is-go .hero__cta .btn--gold .btn__arrow{scale:1;transition:scale .9s cubic-bezier(.34,1.4,.5,1) 1.65s,transform .45s var(--ease)}
+.hero.is-calm *{transition:none!important}
