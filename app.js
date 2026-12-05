@@ -21,8 +21,8 @@
   /* Fostra photo reveal: a stone panel slides off to the right, the navy panel
      beneath follows half a second later, and the picture settles from 1.25x
      over 2.5s. Fires when the photo's top reaches 80% of the screen. */
-  const iaEls = $$('.how__ph, .pa, .action__ph, .atty__c, .reviews__ph, .contact__ph, .post__img').filter(e => !e.closest('[hidden]'));
-  const pills = $$('.ipill');
+  // only the large single photos, as on Fostra; never the practice cards or the pill photos
+  const iaEls = $$('.how__ph, .reviews__ph, .contact__ph').filter(e => !e.closest('[hidden]'));
   const QUAD_IN = 'cubic-bezier(.55,.085,.68,.53)';
   const reveal = (el, delay = 0) => {
     if (calm || el.dataset.ia !== 'wait') return;
@@ -39,7 +39,7 @@
     else go();
   };
   if (!calm) {
-    [...iaEls, ...pills].forEach(el => {
+    iaEls.forEach(el => {
       if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
       el.insertAdjacentHTML('beforeend', '<i class="ia__d" aria-hidden="true"></i><i class="ia__l" aria-hidden="true"></i>');
       el.dataset.ia = 'wait';
@@ -251,7 +251,7 @@
       const vh = innerHeight, r = ink.getBoundingClientRect();
       const p = calm ? 1 : cl((vh * .86 - r.top) / (r.height + vh * .55));
       const lit = Math.round(p * words.length);
-      words.forEach((w, i) => { w.classList.toggle('on', i < lit); if (i < lit && w.dataset.ia === 'wait') reveal(w); });
+      words.forEach((w, i) => w.classList.toggle('on', i < lit));
       if (stairs) {
         const s = stairs.getBoundingClientRect(), st = vh * .92, en = vh * .2;
         const q = calm ? 1 : cl((st - s.top) / (st - en));
