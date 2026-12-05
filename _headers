@@ -1,0 +1,11 @@
+# Cloudflare Pages response headers (GitHub Pages ignores this file).
+# Photos, video and fonts rarely change: let browsers keep them for a week.
+# HTML keeps Cloudflare's default (always revalidate) so edits show at once.
+
+/img/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/fonts/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/*
+  X-Robots-Tag: noindex
