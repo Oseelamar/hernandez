@@ -601,3 +601,24 @@ html[lang=es] .hero__h{font-size:clamp(34px,4.2vw,64px)}
   .js .wc.in .wc__tk{scale:1}
 }
 @media (prefers-reduced-motion:reduce){.js .wc__card,.js .wc__tk{opacity:1!important;transform:none!important;scale:1!important;transition:none!important}}
+
+/* ---------- field section on phone: VCASS-style dense photo clusters, compact copy ---------- */
+@media (max-width:900px){
+  .action{min-height:auto;padding:330px var(--pad) 350px}
+  .action .h1{font-size:clamp(34px,9.4vw,44px);line-height:1.04}
+  .action__copy p{margin:20px 0 32px;font-size:15px;line-height:1.6;color:rgba(255,255,255,.72);max-width:320px}
+  /* figures: year and offices side by side, team count centred beneath */
+  .action__nums{display:grid;grid-template-columns:1fr 1fr;gap:26px 16px;width:100%;max-width:330px;margin:0 0 34px}
+  .action__nums > div:nth-child(3){grid-column:1/-1;justify-self:center}
+  .action__nums dt{font-size:36px}
+  .action__nums dd{margin-top:10px;font-size:10px;line-height:1.5;max-width:13em;margin-left:auto;margin-right:auto}
+  /* photo clusters: sizes in VCASS's phone ratios (24 / 30-40 / 50 vw), overlapping and bleeding off the edges */
+  .action__ph{display:block}
+  .p2{left:5vw;top:44px;right:auto;bottom:auto;width:30vw;aspect-ratio:4/5}
+  .p3{left:40vw;top:84px;right:auto;bottom:auto;width:48vw;aspect-ratio:4/3}
+  .p4{right:-5vw;left:auto;top:14px;bottom:auto;width:24vw;aspect-ratio:4/5}
+  .p1{left:-6vw;top:178px;right:auto;bottom:auto;width:40vw;aspect-ratio:4/3}
+  .p6{left:6vw;bottom:64px;top:auto;right:auto;width:52vw;aspect-ratio:5/4}
+  .p7{right:5vw;left:auto;bottom:178px;top:auto;width:28vw;aspect-ratio:4/5}
+  .p5{right:-8vw;left:auto;bottom:16px;top:auto;width:40vw;aspect-ratio:4/3}
+}

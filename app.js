@@ -148,7 +148,8 @@
     const a = action.getBoundingClientRect();
     if (a.bottom > 0 && a.top < vh) {
       const c = (a.top + a.height / 2 - vh / 2);
-      phs.forEach(p => p.style.transform = `translate3d(0,${c * +p.dataset.speed}px,0)`);
+      const k = innerWidth < 900 ? .35 : 1;
+      phs.forEach(p => p.style.transform = `translate3d(0,${c * +p.dataset.speed * k}px,0)`);
     }
   };
   addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
