@@ -283,6 +283,13 @@
     document.addEventListener('hl:lang', () => { split(); paint(); });
   }
 
+  /* Why Hernandez on phone: pager follows the swipe */
+  const wsRail = $('.ws__rail'), wsDots = $$('.ws__pager i');
+  if (wsRail) wsRail.addEventListener('scroll', () => {
+    const k = Math.round(wsRail.scrollLeft / (wsRail.firstElementChild.offsetWidth + 12));
+    wsDots.forEach((dot, i) => dot.classList.toggle('on', i === k));
+  }, { passive: true });
+
   /* English / Español */
   const tx = $$('[data-es]');
   tx.forEach(e => e.dataset.en = e.textContent);
