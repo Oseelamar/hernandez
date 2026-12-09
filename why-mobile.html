@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hernandez Law · Why Hernandez, five phone layouts</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://portfolio-analytics.collinsabuduac.workers.dev/t.js"></script>
+<style>
+body{background:#E7E2D5}
+.page{max-width:440px;margin:0 auto;background:var(--paper);min-height:100vh;box-shadow:0 0 60px rgba(31,34,52,.08)}
+.bar{position:sticky;top:0;z-index:20;display:flex;gap:6px;overflow-x:auto;padding:12px 16px;background:rgba(247,244,236,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);scrollbar-width:none}
+.bar::-webkit-scrollbar{display:none}
+.bar a{flex:none;font:var(--ui);letter-spacing:var(--ui-track);text-transform:uppercase;padding:9px 13px;border:1px solid var(--line);border-radius:99px;background:#fff;color:var(--ink)}
+.tag{padding:14px 20px;background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);font:var(--ui);letter-spacing:var(--ui-track);text-transform:uppercase;color:var(--grey);line-height:1.6;scroll-margin-top:58px}
+.tag b{color:var(--ink)}
+.opt{padding:64px 20px 72px}
+.hd .eb{display:flex;align-items:center;gap:10px;font:var(--ui);letter-spacing:var(--ui-track);text-transform:uppercase;margin-bottom:16px}
+.hd .eb::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold-2)}
+.hd h2{font-family:var(--serif);font-weight:400;font-size:44px;line-height:1;letter-spacing:-.035em}
+.hd p{margin-top:14px;font-size:16px;line-height:1.55;color:var(--body)}
+.cap{font:var(--ui);letter-spacing:var(--ui-track);text-transform:uppercase}
+/* marks */
+.tk{flex:none;width:24px;height:24px;border-radius:50%;background:var(--navy);display:grid;place-items:center}
+.tk svg{width:12px;height:12px;fill:none;stroke:var(--gold);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.tk--o{background:none;border:1px solid var(--navy)}.tk--o svg{stroke:var(--navy)}
+.no{flex:none;width:24px;height:24px;display:grid;place-items:center}
+.no::before{content:"";width:12px;height:1.5px;background:#B5B3AC}
+.btns{display:flex;flex-direction:column;gap:10px;margin-top:36px}
+.btns .btn{justify-content:space-between}
+
+/* ---------- 1 · feature cards ---------- */
+.o1 .list{margin-top:36px;display:grid;gap:12px}
+.o1 .card{background:#fff;border-radius:18px;padding:20px 20px 18px;box-shadow:0 1px 2px rgba(31,34,52,.04),0 14px 30px -18px rgba(31,34,52,.18)}
+.o1 .card h3{font-size:17px;font-weight:500;letter-spacing:-.015em;line-height:1.35}
+.o1 .row{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.o1 .row > div{display:flex;flex-direction:column;align-items:center;gap:9px;text-align:center}
+.o1 .row .cap{font-size:9.5px;color:var(--grey);line-height:1.3}
+.o1 .row > div:first-child .cap{color:var(--navy)}
+
+/* ---------- 2 · segmented compare ---------- */
+.o2 .seg{display:flex;margin-top:32px;padding:4px;border-radius:99px;background:var(--paper-2)}
+.o2 .seg button{flex:1;border:0;background:none;padding:12px 8px;border-radius:99px;font:var(--ui);letter-spacing:var(--ui-track);text-transform:uppercase;color:var(--grey);cursor:pointer;transition:background .35s var(--ease),color .35s}
+.o2 .seg button.on{background:var(--navy);color:#fff}
+.o2 .tbl{margin-top:18px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}
+.o2 .tr{display:grid;grid-template-columns:1fr 86px 86px;align-items:center;min-height:62px;padding-left:16px}
+.o2 .tr + .tr{border-top:1px solid var(--line)}
+.o2 .tr > span{font-size:15px;font-weight:500;line-height:1.35;padding:12px 10px 12px 0}
+.o2 .tr > i{justify-self:center;font-style:normal}
+.o2 .th{min-height:56px;background:var(--paper)}
+.o2 .th b{justify-self:center;text-align:center;padding:0 6px;letter-spacing:.1em!important;font:var(--ui);letter-spacing:var(--ui-track);text-transform:uppercase;font-size:9.5px;line-height:1.35;color:var(--grey)}
+.o2 .th b:first-of-type{font:400 16px/1 var(--serif);letter-spacing:-.02em;text-transform:none;color:var(--navy)}
+.o2 .th b:first-of-type{letter-spacing:-.02em!important}
+.o2 .tr > *:nth-child(2){background:rgba(216,199,140,.16);align-self:stretch;display:grid;place-items:center;width:100%}
+.o2 .swap{transition:opacity .3s}
+.o2 .swap.out{opacity:0}
+
+/* ---------- 3 · our checklist + the others ---------- */
+.o3 .us{margin-top:36px;background:var(--navy);color:#fff;border-radius:22px;padding:26px 22px}
+.o3 .us .top{display:flex;justify-content:space-between;align-items:baseline}
+.o3 .us h3{font:400 26px/1 var(--serif);letter-spacing:-.03em}
+.o3 .us .top .cap{color:var(--gold)}
+.o3 .us ul{list-style:none;margin-top:20px}
+.o3 .us li{display:flex;gap:14px;align-items:center;padding:13px 0;border-top:1px solid rgba(255,255,255,.12);font-size:15.5px;line-height:1.35}
+.o3 .us .tk{background:var(--gold)}.o3 .us .tk svg{stroke:var(--navy)}
+.o3 .them{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.o3 .them > div{background:#fff;border-radius:18px;padding:18px 16px;box-shadow:0 14px 30px -20px rgba(31,34,52,.2)}
+.o3 .them .cap{color:var(--grey);font-size:10px;line-height:1.35;min-height:28px;display:block}
+.o3 .them b{display:block;font:400 34px/1 var(--serif);letter-spacing:-.03em;color:var(--navy);margin-top:12px}
+.o3 .them b small{font-size:.5em;color:var(--grey)}
+.o3 .meter{display:flex;gap:3px;margin-top:12px}
+.o3 .meter i{flex:1;height:4px;border-radius:2px;background:var(--line)}
+.o3 .meter i.f{background:var(--gold-2)}
+
+/* ---------- 4 · scoreboard ---------- */
+.o4 .board{margin-top:36px;display:grid;gap:12px}
+.o4 .sc{border-radius:20px;padding:20px;background:#fff;box-shadow:0 14px 30px -20px rgba(31,34,52,.2)}
+.o4 .sc--us{background:var(--navy);color:#fff}
+.o4 .sc summary{list-style:none;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;cursor:pointer}
+.o4 .sc summary::-webkit-details-marker{display:none}
+.o4 .sc h3{font:400 22px/1.05 var(--serif);letter-spacing:-.03em}
+.o4 .sc .score{font:400 40px/1 var(--serif);letter-spacing:-.04em;grid-row:1/3;grid-column:2}
+.o4 .sc .score small{font-size:.45em;opacity:.55}
+.o4 .dots{display:flex;gap:6px}
+.o4 .dots i{width:10px;height:10px;border-radius:50%;border:1px solid var(--line)}
+.o4 .dots i.f{background:var(--gold-2);border-color:var(--gold-2)}
+.o4 .sc--us .dots i.f{background:var(--gold);border-color:var(--gold)}
+.o4 .more{grid-column:1/3;margin-top:8px;font:var(--ui);letter-spacing:var(--ui-track);text-transform:uppercase;color:var(--grey);font-size:10px}
+.o4 .sc--us .more{color:var(--gold)}
+.o4 .sc[open] .more::after{content:" –"}.o4 .sc:not([open]) .more::after{content:" +"}
+.o4 .sc ul{list-style:none;margin-top:16px}
+.o4 .sc li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+.o4 .sc--us li{border-color:rgba(255,255,255,.12)}
+.o4 .sc--us .tk{background:var(--gold)}.o4 .sc--us .tk svg{stroke:var(--navy)}
+
+/* ---------- 5 · swipe columns ---------- */
+.o5 .rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:36px -20px 0;padding:0 20px 8px;scrollbar-width:none}
+.o5 .rail::-webkit-scrollbar{display:none}
+.o5 .col{flex:0 0 82%;scroll-snap-align:start;border-radius:22px;padding:24px 20px;background:#fff;box-shadow:0 14px 30px -20px rgba(31,34,52,.2)}
+.o5 .col--us{background:var(--navy);color:#fff}
+.o5 .col .cap{color:var(--grey)}.o5 .col--us .cap{color:var(--gold)}
+.o5 .col h3{font:400 28px/1.05 var(--serif);letter-spacing:-.03em;margin-top:10px}
+.o5 .col ul{list-style:none;margin-top:20px}
+.o5 .col li{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.35}
+.o5 .col--us li{border-color:rgba(255,255,255,.12)}
+.o5 .col li.x{color:var(--grey)}
+.o5 .col--us .tk{background:var(--gold)}.o5 .col--us .tk svg{stroke:var(--navy)}
+.o5 .pager{display:flex;justify-content:center;gap:8px;margin-top:18px}
+.o5 .pager i{width:7px;height:7px;border-radius:50%;background:var(--line);transition:background .3s,width .3s}
+.o5 .pager i.on{width:22px;border-radius:4px;background:var(--navy)}
+
+/* entrance */
+.js .in-up{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0) * 70ms)}
+.js .in-up.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="page">
+  <nav class="bar">
+    <a href="#o1">1 · Cards</a><a href="#o2">2 · Compare</a><a href="#o3">3 · Checklist</a><a href="#o4">4 · Scoreboard</a><a href="#o5">5 · Swipe</a>
+  </nav>
+
+  <!-- 1 -->
+  <div class="tag" id="o1"><b>Option 1</b> · One card per promise, the three answers side by side underneath</div>
+  <section class="opt o1">
+    <div class="hd"><p class="eb">Why Hernandez</p><h2>Why Hernandez?</h2></div>
+    <div class="list" data-build="o1"></div>
+    <div class="btns"><a class="btn btn--navy" href="#o1"><span>Free consultation</span><i class="btn__arrow"></i></a><a class="btn btn--line" href="#o1"><span>Meet the attorneys</span><i class="btn__arrow"></i></a></div>
+  </section>
+
+  <!-- 2 -->
+  <div class="tag" id="o2"><b>Option 2</b> · Two columns only: us against the one you pick, so every label has room</div>
+  <section class="opt o2">
+    <div class="hd"><p class="eb">Why Hernandez</p><h2>Why Hernandez?</h2><p>Compare us with:</p></div>
+    <div class="seg"><button class="on" data-c="1">Out-of-town firm</button><button data-c="2">On your own</button></div>
+    <div class="tbl" data-build="o2"></div>
+    <div class="btns"><a class="btn btn--navy" href="#o2"><span>Free consultation</span><i class="btn__arrow"></i></a></div>
+  </section>
+
+  <!-- 3 -->
+  <div class="tag" id="o3"><b>Option 3</b> · Our full checklist in navy, the alternatives scored below</div>
+  <section class="opt o3">
+    <div class="hd"><p class="eb">Why Hernandez</p><h2>Why Hernandez?</h2></div>
+    <div class="us in-up"><div class="top"><h3>Hernandez Law</h3><span class="cap">6 of 6</span></div><ul data-build="o3"></ul></div>
+    <div class="them">
+      <div class="in-up" style="--i:1"><span class="cap">Out-of-town firm</span><b>2<small> / 6</small></b><div class="meter"><i class="f"></i><i class="f"></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="in-up" style="--i:2"><span class="cap">On your own</span><b>0<small> / 6</small></b><div class="meter"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="btns"><a class="btn btn--navy" href="#o3"><span>Free consultation</span><i class="btn__arrow"></i></a></div>
+  </section>
+
+  <!-- 4 -->
+  <div class="tag" id="o4"><b>Option 4</b> · Scoreboard: three rows with a score, tap any to see the detail</div>
+  <section class="opt o4">
+    <div class="hd"><p class="eb">Why Hernandez</p><h2>Why Hernandez?</h2></div>
+    <div class="board" data-build="o4"></div>
+    <div class="btns"><a class="btn btn--navy" href="#o4"><span>Free consultation</span><i class="btn__arrow"></i></a></div>
+  </section>
+
+  <!-- 5 -->
+  <div class="tag" id="o5"><b>Option 5</b> · Swipe: one card per choice, us first, the next one peeking in</div>
+  <section class="opt o5">
+    <div class="hd"><p class="eb">Why Hernandez</p><h2>Why Hernandez?</h2></div>
+    <div class="rail" data-build="o5"></div>
+    <div class="pager"><i class="on"></i><i></i><i></i></div>
+    <div class="btns"><a class="btn btn--navy" href="#o5"><span>Free consultation</span><i class="btn__arrow"></i></a></div>
+  </section>
+</div>
+
+<script>
+(() => {
+  document.documentElement.classList.add('js');
+  const rows = [
+    ['Free consultation for injury claims', 1, 0],
+    ['No recovery, no fee', 1, 0],
+    ['Same-day and after-hours appointments', 0, 0],
+    ['Prompt help getting medical care', 0, 0],
+    ['A fully bilingual team', 0, 0],
+    ['Local offices in Fresno and Madera since 1982', 0, 0],
+  ];
+  const cols = ['Hernandez Law', 'Out-of-town firm', 'On your own'];
+  const tick = (o) => `<i class="tk${o ? ' tk--o' : ''}"><svg viewBox="0 0 12 12"><path d="M2.5 6.3l2.2 2.2L9.5 3.7"/></svg></i>`;
+  const mark = (v, o) => v ? tick(o) : '<i class="no"></i>';
+  const B = n => document.querySelector(`[data-build="${n}"]`);
+
+  B('o1').innerHTML = rows.map((r, i) => `<article class="card in-up" style="--i:${i}"><h3>${r[0]}</h3><div class="row">
+      <div>${mark(1)}<span class="cap">Hernandez</span></div><div>${mark(r[1], 1)}<span class="cap">Out-of-town</span></div><div>${mark(r[2], 1)}<span class="cap">On your own</span></div></div></article>`).join('');
+
+  const o2 = c => `<div class="tr th"><span></span><b>Hernandez</b><b class="swap">${cols[c]}</b></div>` +
+    rows.map(r => `<div class="tr"><span>${r[0]}</span><i>${mark(1)}</i><i class="swap">${mark(r[c], 1)}</i></div>`).join('');
+  B('o2').innerHTML = o2(1);
+  document.querySelectorAll('.o2 .seg button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.o2 .seg button').forEach(x => x.classList.toggle('on', x === b));
+    const t = B('o2'); t.querySelectorAll('.swap').forEach(s => s.classList.add('out'));
+    setTimeout(() => { t.innerHTML = o2(+b.dataset.c); }, 220);
+  }));
+
+  B('o3').innerHTML = rows.map(r => `<li>${tick()}<span>${r[0]}</span></li>`).join('');
+
+  const score = c => c === 0 ? 6 : rows.filter(r => r[c]).length;
+  B('o4').innerHTML = cols.map((n, c) => `<details class="sc${c ? '' : ' sc--us'} in-up" style="--i:${c}"${c ? '' : ' open'}><summary>
+      <h3>${n}</h3><span class="score">${score(c)}<small> / 6</small></span>
+      <span class="dots">${rows.map((_, i) => `<i class="${i < score(c) ? 'f' : ''}"></i>`).join('')}</span>
+      <span class="more">${c ? 'See what’s missing' : 'See all six'}</span></summary>
+      <ul>${rows.map(r => `<li><span>${r[0]}</span>${mark(c ? r[c] : 1, c > 0)}</li>`).join('')}</ul></details>`).join('');
+
+  B('o5').innerHTML = cols.map((n, c) => `<article class="col${c ? '' : ' col--us'}"><span class="cap">${c ? "The alternative" : "Our firm"}</span><h3>${n}</h3>
+      <ul>${rows.map(r => { const v = c ? r[c] : 1; return `<li class="${v ? '' : 'x'}">${mark(v, c > 0)}<span>${r[0]}</span></li>`; }).join('')}</ul></article>`).join('');
+  const rail = B('o5'), dots = [...document.querySelectorAll('.o5 .pager i')];
+  rail.addEventListener('scroll', () => { const k = Math.round(rail.scrollLeft / (rail.firstElementChild.offsetWidth + 12)); dots.forEach((d, i) => d.classList.toggle('on', i === k)); }, { passive: true });
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.in-up').forEach(e => io.observe(e));
+})();
+</script>
+</body>
+</html>
