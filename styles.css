@@ -282,16 +282,17 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .nofee p{color:rgba(255,255,255,.78);margin-bottom:auto;padding-bottom:36px}
 
 /* ---------- in action (collage) ---------- */
-.action{position:relative;background:var(--navy-2);color:#fff;min-height:clamp(760px,62vw,940px);display:grid;place-items:center;overflow:hidden;padding:120px var(--pad)}
+.action{position:relative;background:var(--navy-2);color:#fff;min-height:max(1400px,112vw);display:grid;place-items:center;overflow:hidden;padding:120px var(--pad)}
 .action__ph{position:absolute;overflow:hidden;will-change:transform}
 .action__ph img{width:100%;height:100%;object-fit:cover}
-.p1{left:3%;top:10%;width:16vw;aspect-ratio:4/3}
-.p2{left:23%;top:4%;width:9vw;aspect-ratio:4/5}
-.p3{right:24%;top:5%;width:14vw;aspect-ratio:4/3}
-.p4{right:3%;top:18%;width:10vw;aspect-ratio:4/5}
-.p5{left:5%;bottom:8%;width:14vw;aspect-ratio:4/3}
-.p6{right:5%;bottom:6%;width:16vw;aspect-ratio:5/4}
-.p7{left:26%;bottom:3%;width:8.5vw;aspect-ratio:4/5}
+/* VCASS scale: 16vw portraits, 24vw landscapes, one 35vw lead image */
+.p1{left:2%;top:4%;width:24vw;aspect-ratio:4/3}
+.p2{left:30%;top:2%;width:16vw;aspect-ratio:4/5}
+.p3{right:22%;top:9%;width:24vw;aspect-ratio:4/3}
+.p4{right:2%;top:24%;width:16vw;aspect-ratio:4/5}
+.p5{left:3%;bottom:15%;width:24vw;aspect-ratio:4/3}
+.p6{right:5%;bottom:4%;width:35vw;aspect-ratio:5/4}
+.p7{left:31%;bottom:3%;width:16vw;aspect-ratio:4/5}
 .p2 img,.p4 img,.p7 img{object-position:50% 10%;transform:scale(1.45);transform-origin:50% 22%}
 .action__copy{position:relative;z-index:2;max-width:940px;text-align:center;display:flex;flex-direction:column;align-items:center}
 .action .h1 > span{display:block}
